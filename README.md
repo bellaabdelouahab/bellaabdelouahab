@@ -3,6 +3,8 @@
   <img alt="Abdelouahab Bella, web developer and data analyst" src="https://raw.githubusercontent.com/bellaabdelouahab/bellaabdelouahab/main/assets/banner-light.svg" width="640">
 </picture>
 
+**Abdelouahab Bella** · <span lang="ar" dir="rtl">عبد الوهاب بلا</span>
+
 I build websites and web applications, and turn business data into dashboards and reports that people can act on.
 
 [![Website](https://img.shields.io/badge/Website-abdelouahab.xyz-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://abdelouahab.xyz)
