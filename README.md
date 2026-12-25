@@ -9,7 +9,7 @@ I build websites and web applications, and turn business data into dashboards an
 
 [![Website](https://img.shields.io/badge/Website-abdelouahab.xyz-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://abdelouahab.xyz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-abdelouahab--bella-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelouahab-bella/)
-[![Book a call](https://img.shields.io/badge/Book%20a%20call-30%20min-555?style=flat-square&logo=googlecalendar&logoColor=white)](https://calendly.com/abdobella977/30min)
+[![Book a call](https://img.shields.io/badge/Book%20a%20call-30%20min-555?style=flat-square&logo=googlecalendar&logoColor=white)](https://cal.com/abdelouahab-bella/30min)
 [![Email](https://img.shields.io/badge/Email-abdobella977%40gmail.com-555?style=flat-square&logo=gmail&logoColor=white)](mailto:abdobella977@gmail.com)
 
 ## What I do
